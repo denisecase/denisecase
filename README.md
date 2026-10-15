@@ -153,7 +153,7 @@ using uv, ruff, ty, Zensical, GitHub repositories, and modern project convention
 
 - [⭐applied-computing-foundations](https://denisecase.github.io/applied-computing-foundations/) - basics
 - [⭐GUIDE: pro-analytics-02](https://denisecase.github.io/pro-analytics-02/) - guide to professional Python
-- [⭐EXPLAINER: professional projects](https://denisecase.github.io/professional-python-project-explainer/) - click to learn about each file you may see in a professional Python project
+- [⭐EXPLAINER: professional projects](https://pup-pack.github.io/professional-python-project-explainer/app/) - click to learn about each file you may see in a professional Python project
 
 Pro-analytics-02 audio guides (watch videos, chat with a specially-trained bot, and more):
 
