@@ -31,8 +31,10 @@ Consider the timestamps.
 - [structural-explainability](https://github.com/structural-explainability) - designing information structures
   that remain reliable over time, even when interpretations differ.
   Explores ideas applicable to science, policy, law, civic infrastructure, digital twins, and AI explainability.
+- [⭐ SE Bibliography: Math Ops](https://structural-explainability.github.io/se-bibliography-math-ops/)
+- [⭐ SE Bib Tool](https://pypi.org/project/se-bibliography/)
 
-### ⭐ Structural Explainability Paper Series
+### Structural Explainability Paper Series
 
 - [Paper 1 SE 100: Neutral Substrates](https://arxiv.org/abs/2601.14271)
 - [Paper 2 SE 200: Referential Regimes](https://arxiv.org/abs/2601.16152)
