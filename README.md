@@ -26,14 +26,32 @@ Consider the timestamps.
 - [ω(F) ≤ 9/4 over Every Field, in Lean](https://github.com/jzuiddam/omega-nine-quarters-all-fields) -
   Independently generalized the result using a different approach, with Lean verification documented October 7.
 
+## Security in the Age of AI
+
+- [⭐ PQC Organization Triage](https://pypi.org/project/pqc-org-triage/) -
+  Scan GitHub repositories in parallel to support
+  **post-quantum cryptography readiness** and migration planning.
+
 ## Structural Explainability
 
 - [structural-explainability](https://github.com/structural-explainability) - designing information structures
   that remain reliable over time, even when interpretations differ.
   Explores ideas applicable to science, policy, law, civic infrastructure, digital twins, and AI explainability.
-- [⭐ SE Bibliography: Math Ops](https://structural-explainability.github.io/se-bibliography-math-ops/)
-- [⭐ SE Bib Tool](https://pypi.org/project/se-bibliography/)
-
+- [⭐ SE Bibliography: Math Ops](https://structural-explainability.github.io/se-bibliography-math-ops/) -
+  Explore human- and AI-assisted mathematical knowledge, reasoning, decomposition,
+  composition, and cross-domain reuse through an interactive curated bibliography (in progress).
+- [⭐ SE Bibliography Toolkit](https://pypi.org/project/se-bibliography/) -
+  Transform a BibTeX bibliography into interactive timelines,
+  relationship networks, multidimensional heatmaps,
+  and explorable scholarly knowledge collections (in-progress).
+- [⭐ SE SBOM Pilot](https://github.com/structural-explainability/se-pilot-identity-preservation-supply-chain-software) -
+  Investigate identity preservation across software supply chain
+  representations, measuring what survives, changes, or becomes
+  unanchorable during SBOM transformations.
+<!-- - [⭐ SE Cryptographic Migration Pilot](https://github.com/structural-explainability/se-pilot-identity-preservation-cryptographic-migration) -
+  Investigate the preservation of cryptographic use identity
+  as algorithms, implementations, and systems evolve. -->
+  
 ### Structural Explainability Paper Series
 
 - [Paper 1 SE 100: Neutral Substrates](https://arxiv.org/abs/2601.14271)
