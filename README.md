@@ -166,18 +166,7 @@ individual repositories, including structure, configuration, and policy.
 - operational health
 - historical change over time
 
-## Professional Python Guides
-
-Created standards-based tooling and guides for professional Python analytics workflows,
-using uv, ruff, ty, Zensical, GitHub repositories, and modern project conventions.
-
-- [⭐GUIDE: pro-analytics-02](https://denisecase.github.io/pro-analytics-02/) - guide to professional Python
-- [⭐EXPLAINER: professional projects](https://pup-pack.github.io/professional-python-project-explainer/app/) - click to learn about each file you may see in a professional Python project
-
-Pro-analytics-02 audio guides (watch videos, chat with a specially-trained bot, and more):
-
-- [Google NotebookLM: Set Up Machine](https://notebooklm.google.com/notebook/cb972adf-b31e-455a-804e-76ba39783dc4)
-- [Google NotebookLM: Apply Example Project](https://notebook.google.com/notebook/c2de21ca-e973-4a44-9de6-be7ac501eb5d)
+## Professional Python Tools
 
 Python packages and project file templates:
 
@@ -194,6 +183,19 @@ will show sections in the VS Code **Outline** view.
 
 - [Install from Marketplace](https://marketplace.visualstudio.com/items?itemName=DeniseCase.comment-section-outline)
 - [View Source code](https://github.com/denisecase/section-comment-outline)
+
+## Applied Python
+
+Designed and developed [Applied Python](https://github.com/applied-python),
+an open-source educational ecosystem for professional Python projects.
+Designed for reuse.
+
+- [Setup](https://applied-python.github.io/setup/) -
+  cross-platform machine preparation using Git, GitHub, VS Code, and uv
+- [EPIC Workflows](https://applied-python.github.io/epic/) -
+  reusable workflows for professional Python projects
+- [Professional Python Project Explainer](https://pup-pack.github.io/professional-python-project-explainer/) -
+  interactive reference for professional project organization and tooling
 
 ## Data Analytics Fundamentals
 
