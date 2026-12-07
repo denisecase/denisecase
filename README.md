@@ -19,8 +19,7 @@ between mathematical statements.
 One particularly important goal is to preserve recognition 
 of the people whose discoveries made it possible.
 
-I don't know what we'll discover, and that's beautiful. 
-Our adventure is just beginning!
+I don't know what we'll discover, and that's beautiful/WONDER-full/AWEsome. Our adventures are just beginning!
 
 [⭐Explore Math Ops](https://structural-explainability.github.io/se-math-ops/en/)
 
