@@ -1,7 +1,5 @@
 # Welcome
 
----
-
 My research baby was born today!
 
 After years of thinking about how mathematical ideas fit together, 
@@ -24,7 +22,7 @@ of the people whose discoveries made it possible.
 I don't know what we'll discover, and that's beautiful. 
 Our adventure is just beginning!
 
-[Explore](https://structural-explainability.github.io/se-math-ops/en/)
+[⭐Explore Math Ops](https://structural-explainability.github.io/se-math-ops/en/)
 
 > Now, more than ever, we stand on the shoulders of giants.
 
