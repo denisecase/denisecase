@@ -27,6 +27,8 @@ I don't know what we'll discover, and that's beautiful/WONDER-full/AWEsome. Our 
 
 ---
 
+## My Work
+
 My work involves making complex systems understandable
 by making their structure, assumptions, and tradeoffs explicit:
 whether that's how a language model predicts the next token,
