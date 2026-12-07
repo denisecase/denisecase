@@ -1,5 +1,35 @@
 # Welcome
 
+---
+
+My research baby was born today!
+
+After years of thinking about how mathematical ideas fit together, 
+this morning we launched Math Ops, 
+an open-source research project exploring the 
+hidden structures and connections within mathematics.
+
+The idea is a bit like mathematical archaeology: 
+excavating humanity's accumulated mathematical knowledge, 
+discovering recurring patterns, and 
+exploring what might happen when those patterns are combined in new ways.
+
+Already, we have an interactive research tool exploring 
+more than 48,000 mathematical theorems and 1.5 million connections 
+between mathematical statements.
+
+One particularly important goal is to preserve recognition 
+of the people whose discoveries made it possible.
+
+I don't know what we'll discover, and that's beautiful. 
+Our adventure is just beginning!
+
+[Explore](https://structural-explainability.github.io/se-math-ops/en/)
+
+> Now, more than ever, we stand on the shoulders of giants.
+
+---
+
 My work involves making complex systems understandable
 by making their structure, assumptions, and tradeoffs explicit:
 whether that's how a language model predicts the next token,
