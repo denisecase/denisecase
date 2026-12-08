@@ -55,6 +55,10 @@ Consider the timestamps.
 - [ω(F) ≤ 9/4 over Every Field, in Lean](https://github.com/jzuiddam/omega-nine-quarters-all-fields) -
   Independently generalized the result using a different approach, with Lean verification documented October 7.
 
+AI-Assisted progress isn't that different: 
+
+> Imperfect, high velocity, impressive, and still not-quite-as-smart-as-we-would-like
+
 ## Security in the Age of AI
 
 - [⭐ PQC Organization Triage](https://pypi.org/project/pqc-org-triage/) -
