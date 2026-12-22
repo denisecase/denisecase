@@ -1,33 +1,37 @@
 # Welcome
 
-My research baby was born today!
+After years of thinking about how foundational concepts fit together, 
+I'm building open-source research tools to investigate the
+structures, relationships, and patterns underlying what we know
+and how we know it.
 
-After years of thinking about how mathematical ideas fit together, 
-this morning we launched Math Ops, 
-an open-source research project exploring the 
-hidden structures and connections within mathematics.
+The work is focused on structural explainability, and
+It brings together mathematics, computer science, engineering,
+and a lifelong fascination with how things work.
 
+Imagine excavating humanity's accumulated mathematical knowledge,
+discovering recurring patterns, and exploring what might happen
+when those patterns are combined in new ways.
+
+That's the idea behind Math Ops.
+
+Already, we have an interactive research tool exploring
+more than 48,000 mathematical theorems and 1.5 million connections
+between mathematical statements.
 The idea is a bit like mathematical archaeology: 
 excavating humanity's accumulated mathematical knowledge, 
 discovering recurring patterns, and 
 exploring what might happen when those patterns are combined in new ways.
 
-Already, we have an interactive research tool exploring 
-more than 48,000 mathematical theorems and 1.5 million connections 
-between mathematical statements.
+- [⭐ Explore Math Ops](https://structural-explainability.github.io/se-math-ops/en/)
 
-One particularly important goal is to preserve recognition 
-of the people whose discoveries made it possible.
+we highlight applications of this kind of thinking with questions:
 
-I don't know what we'll discover, and that's beautiful/WONDER-full/AWEsome. Our adventures are just beginning!
+- Is a jigsaw puzzle complete? Explore the options with [Jigsaw Puzzle Explorer](https://structural-explainability.github.io/se-explore-jigsaw/en/)
+- Is a software component still the same component? Explore the evidence at [ChainSEC: Software Supply Chain Security](https://chain-sec.github.io/)
 
-[⭐Explore Math Ops](https://structural-explainability.github.io/se-math-ops/en/)
-
-> Now, more than ever, we stand on the shoulders of giants.
-
-[ChainSEC](https://chain-sec.github.io/)
-
----
+Sometimes, remarkably simple questions lead to very
+interesting mathematics.
 
 ## My Work
 
