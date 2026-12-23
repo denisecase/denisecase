@@ -27,7 +27,7 @@ exploring what might happen when those patterns are combined in new ways.
 
 we highlight applications of this kind of thinking with questions:
 
-- Is a jigsaw puzzle complete? Explore the options with [Jigsaw Puzzle Explorer](https://structural-explainability.github.io/se-explore-jigsaw/en/)
+- Is a jigsaw puzzle complete? Explore the options with [Puzzle Explorer](https://structural-explainability.github.io/se-explore-jigsaw/en/)
 - Is a software component still the same component? Explore the evidence at [ChainSEC: Software Supply Chain Security](https://chain-sec.github.io/)
 
 Sometimes, remarkably simple questions lead to very
