@@ -1,4 +1,23 @@
-# Welcome
+# 2026 Portfolio
+
+Building on years of thinking about how foundational concepts fit together,
+2026 added new open-source research tools to investigate the
+structures, relationships, and patterns underlying what we know
+and how we know it.
+
+For example, Math Ops, a form of mathematical archaeology.
+The interactive research tool explores mathematical theorems
+and their underlying relationships.
+Several new tools were added:
+
+- [Explore Math Ops](https://structural-explainability.github.io/se-math-ops/en/)
+- [Puzzle Explorer](https://structural-explainability.github.io/se-explore-jigsaw/en/)
+- [SBOM Explorer](https://structural-explainability.github.io/se-explore-sbom/en/)
+- [ChainSEC: Software Supply Chain Security](https://chain-sec.github.io/)
+
+Remarkably simple questions lead to very interesting mathematics.
+
+## My Work
 
 My work involves making complex systems understandable
 by making their structure, assumptions, and tradeoffs explicit:
@@ -12,11 +31,53 @@ and making them inspectable, structured, and decision-capable.
 I sometimes work from my [baby animal ♪ stress sanctuary](https://denisecase.github.io/bachill/) - click in lower right to start ♪ or from my granddaughter's [peaceful puppy ♪ paradise](https://denisecase.github.io/peaceful-puppy-paradise/) - click in lower right to start ♪ or play with [ArcDoodle](https://denisecase.github.io/ArcDoodle/),
 imagined by our inventor engineer dad and implemented by ChatGPT.
 
+## Intellectual Velocity
+
+Fascinating. The new **intellectual velocity** is stunning.
+
+On October 6, 2026, OpenAI publicly released
+[hundreds of mathematical results](https://github.com/openai/math).
+Within about a day, two independent efforts extended one of those
+results (Problem 107) from complex numbers to every field,
+with formally verified proofs in Lean.
+
+Consider the timestamps.
+
+- [OpenAI Math Problem 107](https://github.com/openai/math/blob/main/lean/docs/107.md) -
+  released October 6, 2026.
+- [Extending the Matrix Multiplication Result over Arbitrary Fields](https://github.com/selanavot/matrix-multiplication-all-fields) -
+  generalized the result using AI agents, with a Lean-verified proof documented October 6.
+- [ω(F) ≤ 9/4 over Every Field, in Lean](https://github.com/jzuiddam/omega-nine-quarters-all-fields) -
+  independently generalized the result using a different approach,
+  with Lean verification documented October 7.
+
+AI-assisted progress:
+
+> Imperfect, high velocity, impressive, and (for now, briefly, here in 2026) still not-quite-as-smart-as-we-would-like.
+
+## Security in the Age of AI
+
+- [PQC Organization Triage](https://pypi.org/project/pqc-org-triage/) -
+  scan GitHub repositories in parallel to support
+  post-quantum cryptography readiness and migration planning.
+
 ## Structural Explainability
 
 - [structural-explainability](https://github.com/structural-explainability) - designing information structures
   that remain reliable over time, even when interpretations differ.
   Explores ideas applicable to science, policy, law, civic infrastructure, digital twins, and AI explainability.
+
+- [SE Bibliography: Math Ops](https://structural-explainability.github.io/se-bibliography-math-ops/) -
+  explore mathematical knowledge, reasoning, decomposition,
+  composition, and cross-domain reuse through an interactive curated bibliography.
+- [SE Bibliography Toolkit](https://pypi.org/project/se-bibliography/) -
+  transform BibTeX bibliographies into interactive timelines,
+  relationship networks, heatmaps, and explorable scholarly knowledge collections.
+- [SE SBOM Pilot](https://github.com/structural-explainability/se-pilot-identity-preservation-supply-chain-software) -
+  investigate identity preservation across software supply-chain representations.
+- [SE Cryptographic Migration Pilot](https://github.com/structural-explainability/se-pilot-identity-preservation-cryptographic-migration) -
+  investigate identity preservation as cryptographic algorithms,
+  implementations, and systems evolve.
 
 ### ⭐ Structural Explainability Paper Series
 
@@ -132,13 +193,7 @@ individual repositories, including structure, configuration, and policy.
 - operational health
 - historical change over time
 
-## Professional Python Guides
-
-Created standards-based tooling and guides for professional Python analytics workflows,
-using uv, ruff, ty, Zensical, GitHub repositories, and modern project conventions.
-
-- [GUIDE: pro-analytics-02](https://denisecase.github.io/pro-analytics-02/) - guide to professional Python
-- [⭐EXPLAINER: professional projects](https://denisecase.github.io/professional-python-project-explainer/) - click to learn about each file you may see in a professional Python project
+## Professional Python Tools
 
 Python packages and project file templates:
 
@@ -156,9 +211,22 @@ will show sections in the VS Code **Outline** view.
 - [Install from Marketplace](https://marketplace.visualstudio.com/items?itemName=DeniseCase.comment-section-outline)
 - [View Source code](https://github.com/denisecase/section-comment-outline)
 
+## Applied Python
+
+Designed and developed [Applied Python](https://github.com/applied-python),
+an open-source educational ecosystem for professional Python projects,
+designed for reuse.
+
+- [Setup](https://applied-python.github.io/setup/) -
+  cross-platform machine preparation using Git, GitHub, VS Code, and uv.
+- [EPIC Workflows](https://applied-python.github.io/epic/) -
+  reusable workflows for professional Python projects.
+- [Professional Python Project Explainer](https://pup-pack.github.io/professional-python-project-explainer/) -
+  interactive reference for professional project organization and tooling.
+
 ## Data Analytics Fundamentals
 
-Designed and maintained a seven-module curriculum for professional Python fundamentals in data analytics.
+Designed and maintained a project-based curriculum for professional Python fundamentals in data analytics.
 The curriculum progresses from project setup and Python foundations through automation,
 structured data processing, notebooks, SQL, applied analytics, and regression.
 
@@ -221,7 +289,7 @@ reusable template, supporting consistency, maintainability, and efficient update
 
 ## Streaming Data
 
-Designed and maintained a seven-module curriculum for professional streaming data pipelines in Python.
+Designed and maintained a project-based curriculum for professional streaming data pipelines in Python.
 The curriculum moves from simulated streams to Kafka producers and consumers,
 derived fields, validation, visualization, storage, and applied streaming scenarios.
 
@@ -237,7 +305,7 @@ derived fields, validation, visualization, storage, and applied streaming scenar
 
 ## Applied Machine Learning
 
-Designed a seven-module curriculum for building, visualizing, and evaluating
+Designed a project-based curriculum for building, visualizing, and evaluating
 machine learning models in Python.
 The curriculum emphasizes characterization, feature engineering, classification,
 regression, ensemble methods, model serving, and professional ML projects.
@@ -260,7 +328,7 @@ Apps
 
 ## Applied Business Intelligence
 
-Designed a seven-module curriculum for building, analyzing, and communicating
+Designed a a project-based curriculum for building, analyzing, and communicating
 business intelligence insights using Python, Apache Spark, and PowerBI.
 The curriculum emphasizes data exploration, preparation, warehousing, OLAP reporting,
 storytelling, and an end-to-end BI pipeline with smart sales data.
@@ -275,7 +343,7 @@ storytelling, and an end-to-end BI pipeline with smart sales data.
 
 ## Continuous Intelligence
 
-Designed a seven-module curriculum for building real-time anomaly detection, signal monitoring, and drift-detection systems in Python.
+Designed a a project-based curriculum for building real-time anomaly detection, signal monitoring, and drift-detection systems in Python.
 The curriculum emphasizes applied monitoring workflows, signal design, rolling analysis, drift detection,
 and continuous intelligence systems.
 
@@ -290,7 +358,7 @@ and continuous intelligence systems.
 
 ## Web Mining and Applied Natural Language Processing (NLP)
 
-Designed and maintained a seven-module curriculum covering text preprocessing, text exploration,
+Adapted a project-based curriculum covering text preprocessing, text exploration,
 API-based data collection, web document acquisition, and NLP pipelines.
 
 - [nlp-01-getting-started](https://github.com/denisecase/nlp-01-getting-started)
