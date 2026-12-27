@@ -69,6 +69,7 @@ I build explorers and illustrators to help me learn the associated tools and lan
 
 - [⭐Structural Explainability](https://github.com/structural-explainability) -
   formal theories, mathematical proofs, scientific investigations, and applied pilots.
+- [⭐SE Theory Introduction](https://structural-explainability.github.io/se-leanguish-kit/en/introduction/)
 - [⭐Math Ops](https://github.com/structural-explainability/se-math-ops) -
   exploring connections, recurring structures, and opportunities for discovery within mathematics.
 - [⭐SE Explore: Puzzles](https://structural-explainability.github.io/se-explore-jigsaw/en/) -
