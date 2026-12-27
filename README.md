@@ -1,48 +1,87 @@
 # Welcome
 
-I am an engineer, researcher, and educator.
-My work focuses on making complex systems understandable, building useful tools, advancing knowledge, and helping others grow their skills.
+I'm an engineer, researcher, and educator.
+My work focuses on making complex systems understandable,
+building useful tools, advancing knowledge, and
+helping others grow their skills.
 
 ## Engineering
 
-I build opinionated open-source software, reusable tools, and professional workflows
+I build opinionated open-source software,
+reusable tools, and professional workflows
 that make it easier to work effectively, with or without AI.
 
-- [⭐PUP Pack](https://github.com/pup-pack) - opinionated repository fleet management tools for standardizing, synchronizing, and validating professional project infrastructure.
-  - [pup-up](https://github.com/pup-pack/pup-up) - pull current templates into a repository, with every change shown before it is applied.
-  - [pup-clean](https://github.com/pup-pack/pup-clean) - remove disposable development artifacts from one repository or many, with a preview before anything is deleted.
-  - [templates](https://github.com/pup-pack/templates) - canonical baseline files for professional Python repositories, organized in additive layers.
-- [⭐Applied Python](https://github.com/applied-python) - professional Python workflows, project development, and streaming data.
+- [⭐PUP Pack](https://github.com/pup-pack) - opinionated
+  repository fleet management tools for standardizing, synchronizing, and
+  validating professional project infrastructure.
+  - [pup-up](https://github.com/pup-pack/pup-up) - pull current
+    templates into a repository, with every change shown before it is applied.
+  - [pup-clean](https://github.com/pup-pack/pup-clean) - remove
+    disposable development artifacts from one repository or many,
+    with a preview before anything is deleted.
+  - [templates](https://github.com/pup-pack/templates) - canonical baseline files
+    for professional Python repositories, organized in additive layers.
+- [⭐Applied Python](https://github.com/applied-python) - professional Python workflows,
+  project development, and streaming data.
 - [⭐VS Code Extension: Comment Section Outline](https://marketplace.visualstudio.com/items?itemName=DeniseCase.comment-section-outline) -
   VS Code extension that shows comment headers such as `# === Setup ===` in the Outline view,
-  for files with little or no native outline ([source](https://github.com/denisecase/section-comment-outline)). Used daily.
-- [Chrome Extension: Custom Web Launcher](https://github.com/denisecase/custom-web-launcher) - customizable Chrome start page and educational web development project ([Chrome Web Store](https://chromewebstore.google.com/detail/custom-web-launcher/hmlhpnmgaidfdbhkcmnhbhejfficmdgc)).
-  Heavily-customized [version](https://github.com/denisecase/chrome_new_tab_ext) used daily.
-- [⭐Structural Explainability](https://github.com/structural-explainability) - tools for formal reasoning, structural visualization, evidence assessment, and reproducible research.
-  - [SE Manifest Schema](https://github.com/structural-explainability/se-manifest-schema) - declare and validate the role of each repository in a research ecosystem.
-  - [SE Theory Reference Kit](https://github.com/structural-explainability/se-theory-reference-kit) - keep Lean theories aligned with their reference artifacts.
-  - [SE Formal Model Kit](https://github.com/structural-explainability/se-formal-model-kit-java) - run Alloy and Refinery models and check results against recorded expectations.
-  - [SE Scientific Record Kit](https://github.com/structural-explainability/se-scientific-record-kit) - preserve scientific records and verify research integrity in Git repositories.
-  - [⭐SE Leanguish Kit](https://github.com/structural-explainability/se-leanguish-kit) - source-linked English readings of formal mathematics.
-  - [SE Bibliography](https://github.com/structural-explainability/se-bibliography) - explore, visualize, and publish BibTeX collections.
-  - Adapters for [SSSOM](https://github.com/structural-explainability/se-adapter-sssom), [MMT](https://github.com/structural-explainability/se-adapter-mmt), and [PyPSA](https://github.com/structural-explainability/se-adapter-pypsa) - inspect mappings, theory morphisms, and energy models while preserving the originals.
-- [Analytics Toolworks](https://github.com/analytics-toolworks) - reusable tools for applied analytics, visualization, and evidence collection.
-  - [PQC Org Triage](https://github.com/analytics-toolworks/pqc-org-triage) - scan GitHub repositories in parallel to support post-quantum cryptography migration review.
-  - [⭐Privacy Logger](https://github.com/analytics-toolworks/privacy-logger) - privacy-aware logging and environment diagnostics for Python projects.
-- [Civic Interconnect](https://github.com/civic-interconnect) - tools for exploring competing values, assumptions, and tradeoffs in complex decisions.
-- [Composable Data](https://github.com/composable-data) - composable vocabularies and protocols for inspectable analytical workflows.
+  for files with little or no native outline
+  ([source](https://github.com/denisecase/section-comment-outline)). Used daily.
+- [Chrome Extension: Custom Web Launcher](https://github.com/denisecase/custom-web-launcher) -
+  customizable Chrome start page and educational web development project
+  ([Chrome Web Store](https://chromewebstore.google.com/detail/custom-web-launcher/hmlhpnmgaidfdbhkcmnhbhejfficmdgc)).
+  Customized [version](https://github.com/denisecase/chrome_new_tab_ext) used daily.
+- [⭐Structural Explainability](https://github.com/structural-explainability) - tools for
+  formal reasoning, structural visualization, evidence assessment, and reproducible research.
+  - [SE Manifest Schema](https://github.com/structural-explainability/se-manifest-schema) - declare
+    and validate the role of each repository in a research ecosystem.
+  - [SE Theory Reference Kit](https://github.com/structural-explainability/se-theory-reference-kit) -
+    keep Lean theories aligned with their reference artifacts.
+  - [SE Formal Model Kit](https://github.com/structural-explainability/se-formal-model-kit-java) -
+    run Alloy and Refinery models and check results against recorded expectations.
+  - [SE Scientific Record Kit](https://github.com/structural-explainability/se-scientific-record-kit) -
+    preserve scientific records and verify research integrity in Git repositories.
+  - [⭐SE Leanguish Kit](https://github.com/structural-explainability/se-leanguish-kit) -
+    source-linked English readings of formal mathematics.
+  - [SE Bibliography](https://github.com/structural-explainability/se-bibliography) -
+    explore, visualize, and publish BibTeX collections.
+  - Adapters for [SSSOM](https://github.com/structural-explainability/se-adapter-sssom),
+    [MMT](https://github.com/structural-explainability/se-adapter-mmt), and
+    [PyPSA](https://github.com/structural-explainability/se-adapter-pypsa) -
+    inspect mappings, theory morphisms, and energy models while preserving the originals.
+- [Analytics Toolworks](https://github.com/analytics-toolworks) - reusable tools for
+  applied analytics, visualization, and evidence collection.
+  - [PQC Org Triage](https://github.com/analytics-toolworks/pqc-org-triage) -
+    scan GitHub repositories in parallel to support post-quantum cryptography migration review.
+  - [⭐Privacy Logger](https://github.com/analytics-toolworks/privacy-logger) -
+    privacy-aware logging and environment diagnostics for Python projects.
+- [Civic Interconnect](https://github.com/civic-interconnect) - tools for
+  exploring competing values, assumptions, and tradeoffs in complex decisions.
+- [Composable Data](https://github.com/composable-data) - composable vocabularies
+  and protocols for inspectable analytical workflows.
 
 ## Research
 
 I enjoy investigating mathematical structures, identity, persistence,
-evidence, and what can be established under specified conditions.
+evidence, and what can be established under given conditions.
+I build explorers and illustrators to help me learn the associated tools and languages
+(e.g. Lean).
 
-- [⭐Structural Explainability](https://github.com/structural-explainability) - formal theories, mathematical proofs, scientific investigations, and applied pilots.
-- [⭐Math Ops](https://github.com/structural-explainability/se-math-ops) - exploring connections, recurring structures, and opportunities for discovery within mathematics.
-- [⭐SE Explore: Puzzles](https://structural-explainability.github.io/se-explore-jigsaw/en/) - interactive investigations of identity, completeness, and formal reasoning ([source](https://github.com/structural-explainability/se-explore-jigsaw)).
-- [⭐SE Explore: SBOM](https://structural-explainability.github.io/se-explore-sbom/en/) - interactive investigations of component correspondence, evidence, and uncertainty in SBOM conversion ([source](https://github.com/structural-explainability/se-explore-sbom)).
-- [Software and Cryptographic Assurance](https://github.com/structural-explainability) - investigating identity preservation, correspondence, and evidentiary assurance in SBOMs, CBOMs, and evolving systems.
-- [Publications](https://arxiv.org/search/?query=Denise+Case&searchtype=author) - structural explainability papers and related research.
+- [⭐Structural Explainability](https://github.com/structural-explainability) -
+  formal theories, mathematical proofs, scientific investigations, and applied pilots.
+- [⭐Math Ops](https://github.com/structural-explainability/se-math-ops) -
+  exploring connections, recurring structures, and opportunities for discovery within mathematics.
+- [⭐SE Explore: Puzzles](https://structural-explainability.github.io/se-explore-jigsaw/en/) -
+  interactive investigations of identity, completeness, and formal reasoning
+  ([source](https://github.com/structural-explainability/se-explore-jigsaw)).
+- [⭐SE Explore: SBOM](https://structural-explainability.github.io/se-explore-sbom/en/) -
+  interactive investigations of component correspondence, evidence, and uncertainty
+  in SBOM conversion ([source](https://github.com/structural-explainability/se-explore-sbom)).
+- [Software and Cryptographic Assurance](https://github.com/structural-explainability) -
+  investigating identity preservation, correspondence, and evidentiary assurance in
+  SBOMs, CBOMs, and evolving systems.
+- [Publications](https://arxiv.org/search/?query=Denise+Case&searchtype=author) -
+  structural explainability papers and related research.
 
 ## Education
 
@@ -62,7 +101,8 @@ Course projects use the shared **Applied Python** guides.
   - [⭐Kafka](https://applied-python.github.io/kafka/) - install, start, and manage Apache Kafka locally for streaming projects.
 - [⭐Privacy Logger](https://github.com/analytics-toolworks/privacy-logger) - privacy-aware logging and environment diagnostics for Python projects.
 - [Applied Models](https://github.com/applied-models) - reproducible analytical and machine-learning applications.
-- [Interactive Explorations](https://github.com/structural-explainability/se-explore-jigsaw) - accessible investigations connecting everyday reasoning with formal mathematics.
+- [Interactive Explorations](https://github.com/structural-explainability/se-explore-jigsaw) -
+  accessible investigations connecting everyday reasoning with formal mathematics.
 
 ### ⭐Data Analytics Fundamentals (44-608)
 
@@ -145,20 +185,26 @@ regression, ensemble methods, model serving, and professional ML projects.
 - [ML Penguin Predictor](https://github.com/denisecase/ml-penguin-predictor) - deployed on Render and HF.
 - [Confusion Matrix Explorer](https://denisecase.github.io/confusion-matrix-explorer/app/) - PyShiny app ([repo](https://github.com/denisecase/confusion-matrix-explorer)).
 - [Why Do We Square Residuals in Linear Regression?](https://github.com/denisecase/python-ml-linear-regression/)
-- [SE Explore: Jigsaw](https://github.com/structural-explainability/se-explore-jigsaw) - accessible investigations connecting everyday reasoning with formal mathematics.
+- [SE Explore: Jigsaw](https://github.com/structural-explainability/se-explore-jigsaw) -
+  accessible investigations connecting everyday reasoning with formal mathematics.
 
 ## Just For Fun
 
 ### MandArt Web (powered by wasm)
 
-- [App mandart-web](https://denisecase.github.io/mandart-web/)
-- [Repo mandart-web](https://github.com/denisecase/mandart-web/)
-- [mandart-engine-rust](https://github.com/denisecase/mandart-engine-rust/)
+- [App mandart-web](https://grandart-studio.github.io/mandart-web/)
+- [Repo mandart-web](https://github.com/grandart-studio/mandart-web/)
+- [mandart-engine-rust](https://github.com/grandart-studio/mandart-engine-rust/)
 
 <div align="center">
-  <img src="images/mandart-web.png" alt="MandArt bright example image" width="400" >
+  <img
+  src="https://raw.githubusercontent.com/grandart-studio/.github/refs/heads/main/profile/images/mandart-web-home.png"
+  alt="MandArt Web"
+  width="400" >
 </div>
 
 ---
 
-For earlier projects, publications, teaching resources, family history, and creative explorations, see my [2026 portfolio](./README_2026.md).
+For earlier projects, publications, teaching resources,
+and creative explorations, see my
+[2026 portfolio](./README_2026.md).

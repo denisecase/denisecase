@@ -1,34 +1,30 @@
 # 2026 Portfolio
 
-Building on years of thinking about how foundational concepts fit together,
 2026 added new open-source research tools to investigate the
 structures, relationships, and patterns underlying what we know
 and how we know it.
 
+Several new tools were added.
 For example, Math Ops, a form of mathematical archaeology.
 The interactive research tool explores mathematical theorems
 and their underlying relationships.
-Several new tools were added:
 
 - [Explore Math Ops](https://structural-explainability.github.io/se-math-ops/en/)
 - [Puzzle Explorer](https://structural-explainability.github.io/se-explore-jigsaw/en/)
 - [SBOM Explorer](https://structural-explainability.github.io/se-explore-sbom/en/)
 - [ChainSEC: Software Supply Chain Security](https://chain-sec.github.io/)
 
-Remarkably simple questions lead to very interesting mathematics.
+Simple questions can lead to interesting mathematics.
 
 ## My Work
 
-My work involves making complex systems understandable
-by making their structure, assumptions, and tradeoffs explicit:
-whether that's how a language model predicts the next token,
-how an agent discovers what tools it has, or
-how a community weighs competing options in high-stakes decisions.
-
 I like taking systems that are opaque, implicit, or fragmented
 and making them inspectable, structured, and decision-capable.
-
-I sometimes work from my [baby animal ♪ stress sanctuary](https://denisecase.github.io/bachill/) - click in lower right to start ♪ or from my granddaughter's [peaceful puppy ♪ paradise](https://denisecase.github.io/peaceful-puppy-paradise/) - click in lower right to start ♪ or play with [ArcDoodle](https://denisecase.github.io/ArcDoodle/),
+I sometimes work from my [baby animal ♪ stress sanctuary](https://denisecase.github.io/bachill/) -
+click in lower right to start ♪ or from my granddaughter's
+[peaceful puppy ♪ paradise](https://denisecase.github.io/peaceful-puppy-paradise/) -
+click in lower right to start ♪ or
+play with [ArcDoodle](https://denisecase.github.io/ArcDoodle/),
 imagined by our inventor engineer dad and implemented by ChatGPT.
 
 ## Intellectual Velocity
@@ -85,14 +81,14 @@ AI-assisted progress:
 - [Paper 2 SE 200: Referential Regimes](https://arxiv.org/abs/2601.16152)
 - [Paper 3 SE 210: Operational Identity](https://arxiv.org/abs/2607.20729) with [verification](https://zenodo.org/records/21499599)
 
-| Repository                                                                                                                | Focus                | Description                                                                                                                |
-| ------------------------------------------------------------------------------------------------------------------------- | -------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| [paper-100-neutral-substrate](https://github.com/structural-explainability/paper-100-neutral-substrate)                   | Neutral substrates   | Neutral-substrate design constraint for shared records under persistent interpretive disagreement                          |
-| [paper-200-identity-regimes](https://github.com/structural-explainability/paper-200-identity-regimes)                     | Referential regimes  | Referential-regime structure required by neutral substrates, deriving six coarse families and nine refined profiles        |
-| [paper-210-operational-identity](https://github.com/structural-explainability/paper-210-operational-identity)             | Operational identity | Finite audit comparing declared identity regimes with operational identity partitions induced by implementation mechanisms |
-| [se-verification-operational-identity](https://github.com/structural-explainability/se-verification-operational-identity) | Operational identity | Reference-implementation check for finite mathematical core of SE-210, Operational Identity                                |
-| [se-pilot-identity-preservation-supply-chain-software](https://github.com/structural-explainability/se-pilot-identity-preservation-supply-chain-software) | SBOM identity preservation | Source-grounded PURL preservation across SPDX and CycloneDX transformations |
-| [se-verification-vulnerability-matching](https://github.com/structural-explainability/se-verification-vulnerability-matching) | SBOM/VEX vulnerability matching | Exploratory evaluation of operational identity and applicability commitments in security tools |
+| Repository                                                                                                                                                | Focus                           | Description                                                                                                                |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| [paper-100-neutral-substrate](https://github.com/structural-explainability/paper-100-neutral-substrate)                                                   | Neutral substrates              | Neutral-substrate design constraint for shared records under persistent interpretive disagreement                          |
+| [paper-200-identity-regimes](https://github.com/structural-explainability/paper-200-identity-regimes)                                                     | Referential regimes             | Referential-regime structure required by neutral substrates, deriving six coarse families and nine refined profiles        |
+| [paper-210-operational-identity](https://github.com/structural-explainability/paper-210-operational-identity)                                             | Operational identity            | Finite audit comparing declared identity regimes with operational identity partitions induced by implementation mechanisms |
+| [se-verification-operational-identity](https://github.com/structural-explainability/se-verification-operational-identity)                                 | Operational identity            | Reference-implementation check for finite mathematical core of SE-210, Operational Identity                                |
+| [se-pilot-identity-preservation-supply-chain-software](https://github.com/structural-explainability/se-pilot-identity-preservation-supply-chain-software) | SBOM identity preservation      | Source-grounded PURL preservation across SPDX and CycloneDX transformations                                                |
+| [se-verification-vulnerability-matching](https://github.com/structural-explainability/se-verification-vulnerability-matching)                             | SBOM/VEX vulnerability matching | Exploratory evaluation of operational identity and applicability commitments in security tools                             |
 
 ## Structural Assurability
 
@@ -164,14 +160,23 @@ Developed the **PUP** tool family to keep a series of academic, instructional,
 research, and applied Python repositories on a consistent professional baseline.
 The tools synchronize shared infrastructure while leaving project-specific content untouched.
 
-- [pup-up](https://github.com/pup-pack/pup-up) - [PyPI](https://pypi.org/project/pup-up/) - synchronizes professional repository infrastructure with maintained project templates
-- [pup-check](https://github.com/pup-pack/pup-check) - [PyPI](https://pypi.org/project/pup-check/) - checks repository structure and configuration for deterministic internal consistency
-- [pup-clean](https://github.com/pup-pack/pup-clean) - [PyPI](https://pypi.org/project/pup-clean/) - prepares instructor repositories for release by identifying and removing generated evidence and artifacts
+- [pup-up](https://github.com/pup-pack/pup-up) - [PyPI](https://pypi.org/project/pup-up/) -
+  synchronizes professional repository infrastructure with maintained project templates
+- [pup-check](https://github.com/pup-pack/pup-check) -
+  [PyPI](https://pypi.org/project/pup-check/) - checks repository structure and configuration
+  for deterministic internal consistency
+- [pup-clean](https://github.com/pup-pack/pup-clean) -
+  [PyPI](https://pypi.org/project/pup-clean/) -
+  prepares instructor repositories for release by identifying and
+  removing generated evidence and artifacts
 
 Supporting infrastructure:
 
-- [pup-core](https://github.com/pup-pack/pup-core) - [PyPI](https://pypi.org/project/pup-core/) - shared repository inspection, metadata, path-safety, and project-structure primitives
-- [templates](https://github.com/pup-pack/templates) - opinionated template files for various project types
+- [pup-core](https://github.com/pup-pack/pup-core) -
+  [PyPI](https://pypi.org/project/pup-core/) - shared repository inspection,
+  metadata, path-safety, and project-structure primitives
+- [templates](https://github.com/pup-pack/templates) -
+  opinionated template files for various project types
 
 `pup-check` provides deterministic conformance checking for
 individual repositories, including structure, configuration, and policy.
@@ -197,9 +202,14 @@ individual repositories, including structure, configuration, and policy.
 
 Python packages and project file templates:
 
-- [datafun-toolkit](https://github.com/denisecase/datafun-toolkit) - [PyPI package](https://pypi.org/project/datafun-toolkit/) - privacy-aware logging and diagnostics
-- [datafun-streaming](https://github.com/denisecase/datafun-streaming) - [PyPI package](https://pypi.org/project/datafun-streaming/) - streaming data analytics utilities
-- [templates](https://github.com/denisecase/templates) - template files for repository infrastructure (with [dc-up](https://github.com/denisecase/dc-up))
+- [datafun-toolkit](https://github.com/denisecase/datafun-toolkit) -
+  [PyPI package](https://pypi.org/project/datafun-toolkit/) -
+  privacy-aware logging and diagnostics
+- [datafun-streaming](https://github.com/denisecase/datafun-streaming) -
+  [PyPI package](https://pypi.org/project/datafun-streaming/) -
+  streaming data analytics utilities
+- [templates](https://github.com/denisecase/templates) -
+  template files for repository infrastructure (with [dc-up](https://github.com/denisecase/dc-up))
 
 ## VS Code Extension to View the Outline of File Comments
 
@@ -376,10 +386,10 @@ API-based data collection, web document acquisition, and NLP pipelines.
 GEDCOM-based family genealogy archives, with private builder repositories
 for source data processing and public redacted tree sites for family history access.
 
+<!--
 - [genealogy-clusiau (org)](https://github.com/genealogy-clusiau) & [public tree](https://genealogy-clusiau.github.io/genealogy-tree/viewer/gedcom-viewer.html)
 - [genealogy-johnson (org)](https://github.com/genealogy-johnson) & [public tree](https://genealogy-johnson.github.io/genealogy-tree/viewer/gedcom-viewer.html)
 
-<!--
 - [genealogy-hall](https://github.com/genealogy-hall) & [public tree](https://genealogy-hall.github.io/genealogy-tree/)
 - [genealogy-kokkinen](https://github.com/genealogy-kokkinen) & [public tree](https://genealogy-kokkinen.github.io/genealogy-tree/)
 -->
@@ -402,7 +412,8 @@ for source data processing and public redacted tree sites for family history acc
     toggle on, select Custom, enter <https://dns.quad9.net/dns-query>
   - Android / Settings / Network & Internet / Private DNS: Set Private DNS provider hostname to <dns.quad9.net> OR add Mullvad VPN and set to Automatic.
   - Starlink App / Settings / Router tab / Custom DNS: Toggle on, enter Primary: 9.9.9.9 and Secondary: 149.112.112.112 (allow 10 min to apply)
-  - Windows / Settings / Network & internet / WiFi / Choose the network name / DNS server assignment: click Edit / Toggle on IPV4 / Preferred DNS: 9.9.9.9 DNS over HTTPS: On (automatic template) /
+  - Windows / Settings / Network & internet / WiFi / Choose the network name / DNS server assignment:
+    click Edit / Toggle on IPV4 / Preferred DNS: 9.9.9.9 DNS over HTTPS: On (automatic template) /
     Alternate DNS: 149.112.112.112 DNS over HTTPS: On (automatic template) / click Save.
   - Verify: <https://on.quad9.net>
 - [Proton Mail Plus](https://proton.me/mail) - email provider, $48/yr
@@ -421,7 +432,8 @@ for source data processing and public redacted tree sites for family history acc
 
 ## Sign-in Sheet Builder
 
-- [signin-sheet-builder](https://github.com/denisecase/signin-sheet-builder) - when you have too many columns to fit on a landscape page and you want 2 rows per member
+- [signin-sheet-builder](https://github.com/denisecase/signin-sheet-builder) -
+  when you have too many columns to fit on a landscape page and you want 2 rows per member
 
 ## Generate QR Code (web app)
 
@@ -460,7 +472,8 @@ Uses `pip` and `venv` with `requirements.txt`:
 
 ## Civic
 
-- [Life Expectancy at Birth (1960–2022)](https://mybinder.org/v2/gh/denisecase/progress-atlas/HEAD?urlpath=voila%2Frender%2Fnotebooks%2Flife_expectancy_compare.ipynb) - interactive chart to compare
+- [Life Expectancy at Birth (1960–2022)](https://mybinder.org/v2/gh/denisecase/progress-atlas/HEAD?urlpath=voila%2Frender%2Fnotebooks%2Flife_expectancy_compare.ipynb) -
+  interactive chart to compare
   life expectancy at birth by country, region, or economic classification.
 - [Life Expectancy By Location (Bar Chart Race)](https://youtu.be/Kn0M-vOGjjI) - YouTube video of the top 30 from 1960-2022
   - [Progress Atlas: Source](https://github.com/denisecase/progress-atlas)
@@ -498,7 +511,8 @@ under explicit policy assumptions.
 - ☆[Zig Bill Utils](https://github.com/denisecase/zig-bill-utils) - high-performance toolkit for analyzing U.S.
   legislative bills.![United States](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/16/country-4x3/us.png "United States")
 - ☆[Py Bill Utils](https://github.com/denisecase/py-bill-utils) - Python project for analyzing U.S.
-  legislative bills.![United States](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/16/country-4x3/us.png "United States") - uses [Zig Bill Utils](https://github.com/denisecase/zig-bill-utils)
+  legislative bills.![United States](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/16/country-4x3/us.png "United States") -
+  uses [Zig Bill Utils](https://github.com/denisecase/zig-bill-utils)
 
 ## Just for Fun
 
@@ -591,8 +605,16 @@ Early reference work:
   [output Frame25](https://github.com/denisecase/mandart-engine-rust/blob/51267a422943c80b571ed16095b2644963d1a143/output/Frame25.png)
 
 <div align="center">
-  <img src="https://github.com/denisecase/MandArt-Discoveries/blob/main/brucehjohnson/frame_pix/Frame25.png?raw=true" alt="MandArt Frame25 example image" width="200" height="200">
-  <img src="https://github.com/denisecase/mandart-engine-rust/blob/51267a422943c80b571ed16095b2644963d1a143/output/Frame25.png?raw=true" alt="MandArt output Frame25 example image" width="200" height="200">
+  <img
+  src="https://github.com/denisecase/MandArt-Discoveries/blob/main/brucehjohnson/frame_pix/Frame25.png?raw=true"
+  alt="MandArt Frame25 example image"
+  width="200"
+  height="200">
+  <img
+  src="https://github.com/denisecase/mandart-engine-rust/blob/51267a422943c80b571ed16095b2644963d1a143/output/Frame25.png?raw=true"
+  alt="MandArt output Frame25 example image"
+  width="200"
+  height="200">
 </div>
 
 ## Smart Sales
@@ -609,10 +631,15 @@ Early reference work:
 
 ## World Diabetes Day - November 14
 
-[World Diabetes Day (WDD)](https://worlddiabetesday.org/) is the world’s largest diabetes awareness campaign reaching a global audience of over 1 billion people in over 160 countries.
-It is marked every year on 14 November, the birthday of Sir Frederick Banting, who co-discovered insulin along with Charles Best in 1922.
+[World Diabetes Day (WDD)](https://worlddiabetesday.org/)
+is the world’s largest diabetes awareness campaign reaching a
+global audience of over 1 billion people in over 160 countries.
+It is marked every year on 14 November, the birthday of
+Sir Frederick Banting, who co-discovered insulin along with Charles Best in 1922.
 
-WDD was created in 1991 by International Diabetes Federation (IDF) and the World Health Organization and became an official United Nations Day in 2006 with the passage of United Nations Resolution 61/225.
+WDD was created in 1991 by International Diabetes Federation (IDF)
+and the World Health Organization and became an official United Nations Day
+in 2006 with the passage of United Nations Resolution 61/225.
 
 - [Insulin Affordability](https://diabetes.org/tools-resources/affordable-insulin)
 
@@ -684,3 +711,7 @@ A SwiftUI app for creating custom art with the Mandelbrot set.
 - ape-1
 - op-aml-csis44670
 - cisagov-development-guide
+
+---
+
+See [current portfolio](./README.md).
