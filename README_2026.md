@@ -223,13 +223,13 @@ will show sections in the VS Code **Outline** view.
 
 ## Applied Python
 
-Designed and developed [Applied Python](https://github.com/applied-python),
+Designed and developed [Applied Python](https://github.com/professional-analytics),
 an open-source educational ecosystem for professional Python projects,
 designed for reuse.
 
-- [Setup](https://applied-python.github.io/setup/) -
+- [Setup](https://professional-analytics.github.io/setup/) -
   cross-platform machine preparation using Git, GitHub, VS Code, and uv.
-- [EPIC Workflows](https://applied-python.github.io/epic/) -
+- [EPIC Workflows](https://professional-analytics.github.io/epic/) -
   reusable workflows for professional Python projects.
 - [Professional Python Project Explainer](https://pup-pack.github.io/professional-python-project-explainer/) -
   interactive reference for professional project organization and tooling.

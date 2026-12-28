@@ -21,7 +21,7 @@ that make it easier to work effectively, with or without AI.
     with a preview before anything is deleted.
   - [templates](https://github.com/pup-pack/templates) - canonical baseline files
     for professional Python repositories, organized in additive layers.
-- [⭐Applied Python](https://github.com/applied-python) - professional Python workflows,
+- [⭐Applied Python](https://github.com/professional-analytics) - professional Python workflows,
   project development, and streaming data.
 - [⭐VS Code Extension: Comment Section Outline](https://marketplace.visualstudio.com/items?itemName=DeniseCase.comment-section-outline) -
   VS Code extension that shows comment headers such as `# === Setup ===` in the Outline view,
@@ -96,10 +96,10 @@ Course projects use the shared **Applied Python** guides.
 
 ### Shared Professional Workflows and Projects
 
-- [Applied Python](https://github.com/applied-python) - professional Python workflows, project development, and streaming data.
-  - [⭐Setup](https://applied-python.github.io/setup/) - prepare a Windows, macOS, or Linux computer, including computing foundations.
-  - [⭐EPIC Workflows](https://applied-python.github.io/epic/) - reusable EPIC workflows for professional Python projects.
-  - [⭐Kafka](https://applied-python.github.io/kafka/) - install, start, and manage Apache Kafka locally for streaming projects.
+- [Applied Python](https://github.com/professional-analytics) - professional Python workflows, project development, and streaming data.
+  - [⭐Setup](https://professional-analytics.github.io/setup/) - prepare a Windows, macOS, or Linux computer, including computing foundations.
+  - [⭐EPIC Workflows](https://professional-analytics.github.io/epic/) - reusable EPIC workflows for professional Python projects.
+  - [⭐Kafka](https://professional-analytics.github.io/kafka/) - install, start, and manage Apache Kafka locally for streaming projects.
 - [⭐Privacy Logger](https://github.com/analytics-toolworks/privacy-logger) - privacy-aware logging and environment diagnostics for Python projects.
 - [Applied Models](https://github.com/applied-models) - reproducible analytical and machine-learning applications.
 - [Interactive Explorations](https://github.com/structural-explainability/se-explore-jigsaw) -
