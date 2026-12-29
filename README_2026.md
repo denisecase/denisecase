@@ -221,9 +221,9 @@ will show sections in the VS Code **Outline** view.
 - [Install from Marketplace](https://marketplace.visualstudio.com/items?itemName=DeniseCase.comment-section-outline)
 - [View Source code](https://github.com/denisecase/section-comment-outline)
 
-## Applied Python
+## Professional Analytics
 
-Designed and developed [Applied Python](https://github.com/professional-analytics),
+Designed and developed [Professional Analytics](https://github.com/professional-analytics),
 an open-source educational ecosystem for professional Python projects,
 designed for reuse.
 

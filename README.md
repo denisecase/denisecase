@@ -21,7 +21,7 @@ that make it easier to work effectively, with or without AI.
     with a preview before anything is deleted.
   - [templates](https://github.com/pup-pack/templates) - canonical baseline files
     for professional Python repositories, organized in additive layers.
-- [⭐Applied Python](https://github.com/professional-analytics) - professional Python workflows,
+- [⭐Professional Analytics](https://github.com/professional-analytics) - professional Python workflows,
   project development, and streaming data.
 - [⭐VS Code Extension: Comment Section Outline](https://marketplace.visualstudio.com/items?itemName=DeniseCase.comment-section-outline) -
   VS Code extension that shows comment headers such as `# === Setup ===` in the Outline view,
@@ -92,11 +92,11 @@ I teach graduate courses in data analytics, databases,
 streaming data, data visualization, business intelligence,
 continuous intelligence, web mining, natural language processing,
 and applied machine learning.
-Course projects use the shared **Applied Python** guides.
+Course projects use the shared **Professional Analytics** guides.
 
 ### Shared Professional Workflows and Projects
 
-- [Applied Python](https://github.com/professional-analytics) - professional Python workflows, project development, and streaming data.
+- [Professional Analytics](https://github.com/professional-analytics) - professional Python workflows, project development, and streaming data.
   - [⭐Setup](https://professional-analytics.github.io/setup/) - prepare a Windows, macOS, or Linux computer, including computing foundations.
   - [⭐EPIC Workflows](https://professional-analytics.github.io/epic/) - reusable EPIC workflows for professional Python projects.
   - [⭐Kafka](https://professional-analytics.github.io/kafka/) - install, start, and manage Apache Kafka locally for streaming projects.
