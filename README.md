@@ -189,6 +189,11 @@ regression, ensemble methods, model serving, and professional ML projects.
 - [SE Explore: Jigsaw](https://github.com/structural-explainability/se-explore-jigsaw) -
   accessible investigations connecting everyday reasoning with formal mathematics.
 
+## Publications
+
+- [Scholarly Publications](https://scholar.google.com/citations?user=CyYceikAAAAJ)
+- [Software Publications](./pubs.md)
+
 ## Notes on Agentic AI
 
 - [Agentic AI](./AGENTIC_AI_CAUTION.md)

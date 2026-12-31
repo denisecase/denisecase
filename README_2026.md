@@ -280,15 +280,7 @@ work reliably with external systems.
 The work uses explicit project conventions, including SKILL.md-based guidance,
 to support agent conformance, tool discovery, and project onboarding.
 
-Artifacts include:
-
-- [Adaptive Conformance Specification (ACS)](https://github.com/adaptive-interfaces/adaptive-conformance-specification) -
-  behavioral protocol for observing, inferring, and conforming before generating artifacts
-- [Adaptive Tool Discovery (ATD)](https://github.com/adaptive-interfaces/adaptive-tool-discovery) -
-  capability mapping for external tool sets
-- [Adaptive Onboarding (AO)](https://github.com/adaptive-interfaces/adaptive-onboarding) -
-  context-building for team/project conventions, ownership, and norms
-- [Example repo](https://github.com/denisecase/.adaptive)
+[Adaptive Interfaces](https://github.com/adaptive-interfaces/) - archived December 2026.
 
 ## Syllabus Generator
 
