@@ -122,7 +122,7 @@ Some are candidates for consolidation with newer packages.
 
 | Package                                                                                   | Purpose                                                                                         |
 | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| [datafun-toolkit](https://github.com/denisecase/datafun-toolkit)                          | Provide privacy-aware logging and diagnostics for instructional projects.                       |
+| [datafun-toolkit](https://github.com/denisecase/datafun-toolkit)                          | Preserve the existing API for instructional projects; implemented by privacy-logger.            |
 | [datakit-lite](https://github.com/denisecase/datakit-lite)                                | Provide lightweight utilities for Python data projects.                                         |
 | [civic-exchange-protocol](https://github.com/civic-interconnect/civic-exchange-protocol)  | Define interoperable records for civic entities, relationships, and exchanges.                  |
 | [civic-transparency-types](https://pypi.org/project/civic-transparency-types/)            | Provide typed Python models for earlier Civic Transparency schemas.                             |
